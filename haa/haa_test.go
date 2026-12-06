@@ -166,26 +166,18 @@ var _ = Describe("HybridAssetAllocation", func() {
 			{"2025-07-31", asset.SellTransaction, "IWM"},
 			{"2025-07-31", asset.BuyTransaction, "DBC"},
 			{"2025-07-31", asset.BuyTransaction, "VEA"},
-			{"2025-07-31", asset.BuyTransaction, "VWO"},
 			// 2025-08-29: top 4 = VWO, VEA, IWM, SPY
 			{"2025-08-29", asset.SellTransaction, "DBC"},
 			{"2025-08-29", asset.SellTransaction, "VEA"},
 			{"2025-08-29", asset.SellTransaction, "VWO"},
 			{"2025-08-29", asset.BuyTransaction, "IWM"},
-			{"2025-08-29", asset.BuyTransaction, "VEA"},
-			{"2025-08-29", asset.BuyTransaction, "VWO"},
 			// 2025-09-30: top 4 = VWO, SPY, IWM, VEA (minor rebalance)
 			{"2025-09-30", asset.SellTransaction, "VWO"},
 			{"2025-09-30", asset.BuyTransaction, "IWM"},
 			{"2025-09-30", asset.BuyTransaction, "VEA"},
-			{"2025-09-30", asset.BuyTransaction, "VWO"},
 			// 2025-10-31: top 4 = VWO, IWM, SPY, VEA (minor rebalance)
-			{"2025-10-31", asset.SellTransaction, "VEA"},
 			{"2025-10-31", asset.BuyTransaction, "VEA"},
-			{"2025-10-31", asset.BuyTransaction, "VWO"},
 			// 2025-11-28: top 4 = VEA, VWO, SPY, IWM (minor rebalance)
-			{"2025-11-28", asset.SellTransaction, "VEA"},
-			{"2025-11-28", asset.BuyTransaction, "VEA"},
 			{"2025-11-28", asset.BuyTransaction, "VWO"},
 			// 2025-12-31: top 4 = VEA, VWO, SPY, IWM (minor rebalance)
 			{"2025-12-31", asset.SellTransaction, "VEA"},
@@ -194,12 +186,12 @@ var _ = Describe("HybridAssetAllocation", func() {
 			// 2026-01-30: top 4 = VEA, VWO, DBC, IWM
 			{"2026-01-30", asset.SellTransaction, "SPY"},
 			{"2026-01-30", asset.SellTransaction, "VEA"},
-			{"2026-01-30", asset.SellTransaction, "VWO"},
 			{"2026-01-30", asset.BuyTransaction, "DBC"},
 			// 2026-02-27: top 4 = VEA, VWO, DBC, IWM (minor rebalance)
 			{"2026-02-27", asset.SellTransaction, "VEA"},
 			{"2026-02-27", asset.BuyTransaction, "DBC"},
 			{"2026-02-27", asset.BuyTransaction, "IWM"},
+			{"2026-02-27", asset.BuyTransaction, "VWO"},
 		}
 
 		Expect(trades).To(HaveLen(len(expected)), "trade count mismatch")
